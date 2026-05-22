@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+pelanggan.csv
+pelanggan_terlabeli.csv
+*.xlsx
+
+*.log
